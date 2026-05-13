@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-do-counter",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "n8n nodes for Do Counter and Campaign API",
   "license": "MIT",
   "homepage": "https://github.com/sandro/n8n-nodes-do-counter",
