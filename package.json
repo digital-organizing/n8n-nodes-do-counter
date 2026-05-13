@@ -3,7 +3,7 @@
   "version": "0.2.2",
   "description": "n8n nodes for Do Counter and Campaign API",
   "license": "MIT",
-  "homepage": "https://github.com/sandro/n8n-nodes-do-counter",
+  "homepage": "https://github.com/digital-organizing/n8n-nodes-do-counter",
   "keywords": [
     "n8n-community-node-package"
   ],
@@ -17,7 +17,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/sandro/n8n-nodes-do-counter.git"
+    "url": "https://github.com/digital-organizing/n8n-nodes-do-counter.git"
   },
   "scripts": {
     "build": "n8n-node build",
