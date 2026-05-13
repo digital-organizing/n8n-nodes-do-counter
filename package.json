@@ -7,6 +7,10 @@
   "keywords": [
     "n8n-community-node-package"
   ],
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
   "author": {
     "name": "Sandro Covo",
     "email": "sandro@digitalorganizing.ch"
